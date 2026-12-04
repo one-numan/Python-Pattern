@@ -1,6 +1,6 @@
 [← Back to Main Notes](../README.md)
 
-# Daily Star Pattern Challenge (632 Days)
+# Daily Star Pattern Challenge (190 Days — Zero Repeats)
 
 > **Purpose:** Build daily coding **consistency**, sharpen **quick focus** with short, well-defined problems, and **stay connected** to Python fundamentals every single day.
 
@@ -17,8 +17,8 @@
 ## Challenge Details
 
 - **Start Date:** `2026-12-03` (Day 001)
-- **End Date:** `2028-08-25` (Day 632)
-- **Total Challenges:** **632** dated Python files (sorted chronologically by `YYYY-MM-DD`)
+- **End Date:** `2027-06-10` (Day 190)
+- **Total Challenges:** **190** unique, non-repeating dated Python files (sorted chronologically by `YYYY-MM-DD`)
 - **Naming Convention:** `<YYYY-MM-DD>_<pattern_name>.py`
 
 ---
@@ -46,4 +46,4 @@
 6. **Crosses, Stars & Symmetries** — `+`, `X`, 8-point asterisks, windmills, concentric squares, spirals
 7. **Arrows, Waves & Polygons** — Directional arrows, chevrons, zig-zag waves, hexagons, trapeziums
 8. **Alphabets & Digits** — All letters `A`–`Z` and digits `0`–`9` (plain and framed)
-9. **Creative & Combined Shapes** — Hearts, trees, Star of David, crowns, houses, rockets, fish, boats, shields, and `2x2` tiled grids
+9. **Mathematical, Fractal & Creative Shapes** — Circle equation ($x^2 + y^2 \le r^2$), hollow ring, Sierpinski bitwise-AND fractal, sine wave, DNA double helix, argyle lattice, hearts, trees, Star of David, crowns, houses, rockets, fish, boats, shields

@@ -8,7 +8,7 @@
 
 | Section | Focus | Notes & Files |
 | :--- | :--- | :--- |
-| **Star Patterns (632-Day Challenge)** | Loop mastery, symmetry, spacing, ASCII geometry | [star_pattern/README.md](./star_pattern/README.md) |
+| **Star Patterns (190-Day Challenge)** | Loop mastery, symmetry, spacing, fractals & ASCII geometry | [star_pattern/README.md](./star_pattern/README.md) |
 | **Interview Pattern Questions** | Real interview problems, logic building, edge cases | [interview_pattern_question/README.md](./interview_pattern_question/README.md) |
 | **Numerical Coding** | Prime numbers, binary/decimal conversion, math logic | [Numerical_Coding/README.md](./Numerical_Coding/README.md) |
 | **Python Generators** | `yield`, `next()`, lazy evaluation, memory efficiency | [generator/README.md](./generator/README.md) |
